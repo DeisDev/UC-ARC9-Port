@@ -1,0 +1,6 @@
+{
+  "title": "[ARC9] Urban Coalition Port [Unofficial]",
+  "type": "weapon",
+  "tags": ["scenic", "realism"],
+  "ignore": ["*.sw.vtx"]
+}

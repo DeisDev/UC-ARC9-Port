@@ -6,7 +6,15 @@ A port of the ArcCW Urban Coalition addons (Urban Decay, Urban Renewal, the HK U
 
 Requires the [ARC9 Weapon Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2910505837).
 
-Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3812993432), or clone this repository into `garrysmod/addons/`.
+Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3812993432), or download this repository and copy `addons/uc_core` into `garrysmod/addons/`. Cloning the whole repository into `garrysmod/addons/` no longer works.
+
+## Repository layout
+
+Each folder in `addons/` is a complete addon.
+
+| Folder | Contents | Changes |
+|---|---|---|
+| `addons/uc_core` | The main port, with all 17 weapons | [Changelog](steam/uc_core/CHANGELOG.md) |
 
 ## Issues
 
